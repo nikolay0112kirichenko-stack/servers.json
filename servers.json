@@ -1,0 +1,13 @@
+[
+  {
+    "name": "GRAND MOBILE",
+    "color": "FF0000",
+    "dopname": "SERVER 1",
+    "maxonline": 100,
+    "online": 1,
+    "ed": true,
+    "ip": "31.77.232.41",
+    "port": 7963,
+    "id": 0
+  }
+]
